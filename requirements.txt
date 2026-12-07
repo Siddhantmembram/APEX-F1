@@ -1,0 +1,6 @@
+
+supabase
+python-dotenv
+pandas
+matplotlib
+pillow
